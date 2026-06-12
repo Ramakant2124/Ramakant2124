@@ -21,7 +21,11 @@
 
 [![divider_sliding_segments](https://raw.githubusercontent.com/Ramakant2124/readme-ux-kit/main/dividers/animated/lines/divider_sliding_segments.svg)](https://github.com/Ramakant2124/Ramakant2124)
 
-- 🔭 **Portfolio Website** http://stately-paletas-154e38.netlify.app
+- 🔭 **Portfolio Website**https://vscode-ramakant-portfolio.vercel.app/
+
+- 🎯 **My Website** http://stately-paletas-154e38.netlify.app
+
+- **Digital Resume**https://unrivaled-alpaca-bc4a2f.netlify.app/
 
 - 🌱 I’m currently learning **Django Framework and React Framework**
 
