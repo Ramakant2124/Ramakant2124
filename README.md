@@ -4,7 +4,9 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:9200FF&height=200&section=header&text=Ramakant%20Chaudhari&fontSize=55&fontColor=ffffff&animation=twinkling" width="100%" />
 </p>
+
 [![divider_arc_reactor](https://raw.githubusercontent.com/Ramakant2124/readme-ux-kit/main/assets/dividers/animated/unique_effects/divider_cyber_cycle.svg)](https://github.com/Ramakant2124/Ramakant2124)
+
 <h1 align="center"><img src="https://media.tenor.com/5kYwzV2zxxkAAAAM/hello-hey.gif" alt="Hello GIF" height="60" width="60" />    I'm Ramakant Chaudhari</h>
 
 </p>
