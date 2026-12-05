@@ -1,7 +1,6 @@
 <p align="center">
-  <img src="data:image/svg+xml;base64,PASTE_YOUR_BASE64_CODE_HERE" width="100%" />
+  <img src="./banner.svg" width="100%" alt="Ramakant Animated Banner">
 </p>
-
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:9200FF&height=200&section=header&text=Ramakant%20Chaudhari&fontSize=55&fontColor=ffffff&animation=twinkling" width="100%" />
