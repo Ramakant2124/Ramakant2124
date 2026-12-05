@@ -1,28 +1,6 @@
-\<!-- Animated Waving Header -->
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Ramakant%20Chaudhari&fontSize=55&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=200\&section=header\&text=Ramakant%20Chaudhari\&fontSize=55\&animation=twinkling)" width="100%" />
 
-\<h2 align="center">🐍 Python Developer | Full Stack Developer\</h2>
-
-\<p align="center">   Python • Django • React • Git • AI/ML \</p>
-
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Python+Developer;Full+Stack+Developer;Django+%7C+React+%7C+Python;Building+Something+Different](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=600\&lines=Python+Developer;Full+Stack+Developer;Django+%7C+React+%7C+Python;Building+Something+Different)" /> \</p>
-
-### 🚀 About Me
-
-- 🐍 Python Developer
-- 💻 Full Stack Developer
-- ⚛️ React & Django
-- 🔧 Git & GitHub
-- 🤖 AI / ML Enthusiast
-
-### 🛠️ Tech Stack
-
-`Python` `Django` `React` `JavaScript` `HTML` `CSS` `Git`
-
-\<p align="center">
-&#x20; ✨ Let's Build Something Different ✨
-\</p>
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%" />
 
