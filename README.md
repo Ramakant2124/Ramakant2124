@@ -1,8 +1,4 @@
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Ramakant%20Chaudhari&fontSize=55&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=200\&section=header\&text=Ramakant%20Chaudhari\&fontSize=55\&animation=twinkling)" width="100%" />
-
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" width="100%" />
 
 
 <p align="center">
