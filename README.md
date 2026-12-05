@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="data:image/svg+xml;base64,PASTE_YOUR_BASE64_CODE_HERE" width="100%" />
+</p>
 
 
 <p align="center">
