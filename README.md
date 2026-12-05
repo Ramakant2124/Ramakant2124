@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="Ramakant Animated Banner">
+  <img src="./banner.svg.svg" width="100%" alt="Ramakant Animated Banner">
 </p>
 
 <p align="center">
